@@ -2,6 +2,14 @@
 
 Static PWA project. All files are already in the repository root so GitHub Pages can publish it directly.
 
+## Version 1.19
+
+- Jack of All Trades is automatically applied from Bard level 2 to every skill without Proficiency or Expertise.
+- Skill proficiency now cycles in Edit mode: none → Proficiency → Expertise → none.
+- Expertise doubles the Proficiency Bonus and uses a gold indicator.
+- Deception starts as Vaelis's Expertise skill.
+- Expertise choices and all skill states are saved locally with the rest of the character sheet.
+
 ## GitHub Pages
 
 1. Create an empty GitHub repository.
